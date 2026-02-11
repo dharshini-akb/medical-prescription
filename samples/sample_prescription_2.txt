@@ -1,0 +1,10 @@
+Patient: Jane Smith
+Doctor: Dr. Johnson
+Date: 12/16/2024
+
+Rx:
+1. Metformin 1000mg - Take once daily with breakfast
+2. Lisinopril 10mg - Take once daily
+3. Simvastatin 20mg - Take once daily at bedtime
+
+Additional Notes: Patient has diabetes and hypertension. Monitor blood pressure and blood sugar.

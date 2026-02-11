@@ -1,0 +1,10 @@
+Patient: Bob Wilson
+Doctor: Dr. Brown
+Date: 12/17/2024
+
+Rx:
+1. Warfarin 5mg - Take once daily at the same time each day
+2. Furosemide 40mg - Take once daily in the morning
+3. Digoxin 0.25mg - Take once daily
+
+Additional Notes: Patient has atrial fibrillation and heart failure. Monitor INR weekly.

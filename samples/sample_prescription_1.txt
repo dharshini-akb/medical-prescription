@@ -1,0 +1,9 @@
+Patient: John Doe
+Doctor: Dr. Smith
+Date: 12/15/2024
+
+Rx:
+1. Amoxicillin 500mg - Take twice daily for 7 days with food
+2. Ibuprofen 200mg - Take as needed for pain, maximum 3 times daily
+
+Additional Notes: Patient has no known allergies. Follow up in 1 week.
